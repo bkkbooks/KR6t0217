@@ -1,0 +1,51 @@
+canonical_identifier: bkk:krp/KR6t0217/v1
+canonical_location: https://kanripo.org/bkk/KR6t0217/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0217_001.yaml, hash: 'sha256:e235e58361e7b3bdeb2cecd30e7dfe22df6218c7ea4a1d6f18dc80331ab755f4'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0217_001.markers.yaml, hash: 'sha256:416d5954664f9f8f149e2c6856b98ddbec112559485cafcb5e649f36bb598bb6'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 9573
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6t0217_T_001-0001b21.h.1
+    span:
+    - body
+    - 0
+    - 9573
+  label: 眞言宗卽身成佛義章一卷
+  type: section
+  level: 2
+metadata:
+  title: 眞言宗即身成佛義章
+  identifiers:
+    krp: KR6t0217
+    canon: T
+    vol: '79'
+    'no': '2511'
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0217.xml
+  edition:
+    short: bkk
+hash: sha256:3d745c44dfe01480d859591e14ebb766ce0c9c5a8c67c12d78b64e4651605bea
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
+editions:
+- short: T

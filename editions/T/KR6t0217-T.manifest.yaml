@@ -1,0 +1,46 @@
+canonical_identifier: bkk:krp/KR6t0217/T/v1
+canonical_location: https://kanripo.org/bkk/KR6t0217/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0217_001-T.yaml, hash: 'sha256:9f54dc1af7c7dba7aceb4ab07e8d0341014dbc6a4acc00d06d7b70e15d56e278'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0217_001-T.markers.yaml, hash: 'sha256:9b8c2f275c8cf457a136f0d4c1fd2e88ea373430655e1c79eb8a86dc1d4e6200'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 9573
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6t0217_T_001-0001b21.h.1
+    span:
+    - body
+    - 0
+    - 9573
+  label: 眞言宗卽身成佛義章一卷
+  type: section
+  level: 2
+metadata:
+  title: 眞言宗即身成佛義章
+  identifiers:
+    krp: KR6t0217
+    canon: T
+    vol: '79'
+    'no': '2511'
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0217.xml
+  edition:
+    short: T
+hash: sha256:7b5133625aaa0130c922409f8d74f0735f62fae4c4c0dedbbc7ed590c483c7f2
